@@ -1,0 +1,90 @@
+/* CounterSection.css - Orange Theme */
+
+:root {
+  --orange-primary: #FF6B35;
+  --orange-light: #FFA62E;
+  --orange-dark: #D85A2C;
+  --text-dark: #333333;
+  --text-light: #666666;
+  --bg-soft: #FFF8F0;
+}
+
+.counter-section {
+  padding: 80px 0;
+  background: linear-gradient(to bottom, #ffe9de, var(--bg-soft));
+  position: relative;
+  overflow: hidden;
+}
+
+.counter-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 107, 53, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.counter-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.counter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.counter-item {
+  padding: 20px;
+}
+
+.counter-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--orange-primary);
+  margin-bottom: 10px;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--orange-primary), var(--orange-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.counter-suffix {
+  font-size: 2.5rem;
+  margin-left: 4px;
+}
+
+.counter-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .counter-number {
+    font-size: 3rem;
+  }
+  .counter-suffix {
+    font-size: 2rem;
+  }
+  .counter-grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .counter-number {
+    font-size: 2.5rem;
+  }
+  .counter-label {
+    font-size: 1rem;
+  }
+}
